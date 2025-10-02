@@ -11,5 +11,7 @@ public class TabbedApp {
         pane.addTab("Tab 3", createTab3 ());
         pane.addTab("Tab 4", createTab4 ());
         pane.addTab("Tab 5", createTab5 ());
+        frame.add(pane);
+        frame.setVisible(true);
     }
     }
