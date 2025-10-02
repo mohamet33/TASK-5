@@ -38,4 +38,10 @@ public class TabbedApp {
         panel.add(new JTextField(15));
         return panel;
     }
+    public  JPanel createTab5(){
+        JPanel panel = new JPanel();
+        panel.add(new JLabel("Input Field 5"));
+        panel.add(new JTextField(15));
+        return panel;
+    }
     }
