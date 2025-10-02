@@ -32,4 +32,10 @@ public class TabbedApp {
         panel.add(new JTextField(15));
         return panel;
     }
+    public  JPanel createTab4(){
+        JPanel panel = new JPanel();
+        panel.add(new JLabel("Input Field 4"));
+        panel.add(new JTextField(15));
+        return panel;
+    }
     }
