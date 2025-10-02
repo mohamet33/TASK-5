@@ -5,5 +5,11 @@ public class TabbedApp {
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setSize(600, 400);
         frame.setLocationRelativeTo(null);
+        JTabbedPane pane = new JTabbedPane();
+        pane.addTab("Tab 1", createTab1 ());
+        pane.addTab("Tab 2", createTab2 ());
+        pane.addTab("Tab 3", createTab3 ());
+        pane.addTab("Tab 4", createTab4 ());
+        pane.addTab("Tab 5", createTab5 ());
     }
     }
