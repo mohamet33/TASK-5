@@ -14,4 +14,10 @@ public class TabbedApp {
         frame.add(pane);
         frame.setVisible(true);
     }
+    public  JPanel createTab1(){
+        JPanel panel = new JPanel();
+        panel.add(new JLabel("Input Field 1"));
+        panel.add(new JTextField(15));
+        return panel;
+    }
     }
